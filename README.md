@@ -6,11 +6,14 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 
 ## What I'm working on
 
-- **[annotated-maps-sp](https://github.com/dcltdw/annotated-maps-sp)** — a multi-tenant map-annotation app where every note is composed of sections that reveal different content to different audiences (public, friends, reputation-gated, private), built on Django + Django-Ninja + PostGIS and React + TypeScript + MapLibre.  Demo can be brought up upon request.
+- **[agent-tracker](https://github.com/dcltdw/agent-tracker)** — a macOS background process that
+  watches my Claude Code and OpenCode sessions: it alerts when one needs input, serves a local
+  dashboard, watches my open PRs and keeps a monthly work log. Python standard library only;
+  rebuilt from a written spec against a 1,071-test conformance suite.
 - **[agents](https://github.com/dcltdw/agents)** — the AGENTS.md rules,
   Claude Code skills plugin, and install tooling my AI coding agents work
   under across these repos.
-- **[kotlin-ramp-up](https://github.com/dcltdw/kotlin-ramp-up)** - a quick exploration of Kotlin using IntelliJ.
+- **[annotated-maps-sp](https://github.com/dcltdw/annotated-maps-sp)** — a multi-tenant map-annotation app where every note is composed of sections that reveal different content to different audiences (public, friends, reputation-gated, private), built on Django + Django-Ninja + PostGIS and React + TypeScript + MapLibre.  Demo can be brought up upon request.
   
 **Fun stuff I'm developing/maintaining**
 
@@ -29,6 +32,7 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 
 **Enlightening, but now back-burnered**
 
+- **[kotlin-ramp-up](https://github.com/dcltdw/kotlin-ramp-up)** - a quick exploration of Kotlin using IntelliJ.
 - **[gtfs-demo](https://github.com/dcltdw/gtfs-demo)** — GTFS-RT spike against the
   MBTA Red and Green lines: realtime arrivals, feed-health monitoring, auth, and a
   Streamlit UI. Python, uv, mypy --strict, ruff, GitHub Actions CI.
@@ -38,17 +42,18 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 <!-- loc-report:begin -->
 | Repo | Code | Tests | Specs | Config | Docs | Total |
 |:---|---:|---:|---:|---:|---:|---:|
-| annotated-maps-sp | 6,629 | 6,695 | 17,189 | 2,492 | 4,140 | 37,145 |
+| agent-tracker | 8,798 | 16,790 | 0 | 7 | 3,682 | 29,277 |
 | agents | 322 | 0 | 2,979 | 0 | 2,812 | 6,113 |
-| kotlin-ramp-up | 597 | 0 | 0 | 1,396 | 733 | 2,726 |
+| annotated-maps-sp | 6,629 | 6,695 | 17,189 | 2,492 | 4,140 | 37,145 |
 | bunnyforge | 7,858 | 13,790 | 16,536 | 904 | 3,577 | 42,665 |
 | bunnyarchives | 0 | 0 | 0 | 0 | 564 | 564 |
 | Understated | 913 | 0 | 0 | 590 | 351 | 1,854 |
 | Flightdeck | 1,701 | 0 | 3,821 | 635 | 590 | 6,747 |
+| kotlin-ramp-up | 597 | 0 | 0 | 1,396 | 733 | 2,726 |
 | gtfs-demo | 2,724 | 2,350 | 0 | 367 | 2,108 | 7,549 |
-| **TOTAL** | **20,744** | **22,835** | **40,525** | **6,384** | **14,875** | **105,363** |
+| **TOTAL** | **29,542** | **39,625** | **40,525** | **6,391** | **18,557** | **134,640** |
 
-*Updated 2026-12-15*
+*Updated 2026-12-18*
 <!-- loc-report:end -->
 
 ## Links
