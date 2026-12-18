@@ -1,10 +1,8 @@
 # David Leung
 
-Currently open to senior backend roles, remote or hybrid, in the Greater Boston area.  *(Current as of August 2026)*
+Backend engineer at Toast, working on how prospective restaurant customers become sales leads: a Kotlin gateway between Toast's web apps and its marketing/scheduling vendors, plus the retries, monitoring, and staged rollouts for resilience and observability.
 
-Senior software engineer based in Somerville, MA. Recent work has been backend work
-across healthcare IT, airline operations, and international public health data pipelines.
-Primary languages are Python and Java; comfortable in TypeScript and SQL.
+Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline operations, and international public health data pipelines.  Primary languages are Kotlin, Python and Java; comfortable in TypeScript and SQL.
 
 ## What I'm working on
 
