@@ -41,7 +41,7 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 <!-- loc-report:begin -->
 | Repo | Code | Tests | Specs | Config | Docs | Total |
 |:---|---:|---:|---:|---:|---:|---:|
-| agent-tracker | 8,798 | 16,790 | 0 | 7 | 3,682 | 29,277 |
+| agent-tracker | 8,798 | 16,790 | 3,452 | 7 | 230 | 29,277 |
 | agents | 322 | 0 | 2,979 | 0 | 2,812 | 6,113 |
 | annotated-maps-sp | 6,629 | 6,695 | 17,189 | 2,492 | 4,140 | 37,145 |
 | bunnyforge | 7,858 | 13,790 | 16,536 | 904 | 3,577 | 42,665 |
@@ -50,7 +50,7 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 | Flightdeck | 1,701 | 0 | 3,821 | 635 | 590 | 6,747 |
 | kotlin-ramp-up | 597 | 0 | 0 | 1,396 | 733 | 2,726 |
 | gtfs-demo | 2,724 | 2,350 | 0 | 367 | 2,108 | 7,549 |
-| **TOTAL** | **29,542** | **39,625** | **40,525** | **6,391** | **18,557** | **134,640** |
+| **TOTAL** | **29,542** | **39,625** | **43,977** | **6,391** | **15,105** | **134,640** |
 
 *Updated 2026-12-18*
 <!-- loc-report:end -->
