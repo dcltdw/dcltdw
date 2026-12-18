@@ -8,8 +8,7 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 
 - **[agent-tracker](https://github.com/dcltdw/agent-tracker)** — a macOS background process that
   watches my Claude Code and OpenCode sessions: it alerts when one needs input, serves a local
-  dashboard, watches my open PRs and keeps a monthly work log. Python standard library only;
-  rebuilt from a written spec against a 1,071-test conformance suite.
+  dashboard, watches my open PRs and keeps a monthly work log. Python standard library only.
 - **[agents](https://github.com/dcltdw/agents)** — the AGENTS.md rules,
   Claude Code skills plugin, and install tooling my AI coding agents work
   under across these repos.
