@@ -1,6 +1,6 @@
 # David Leung
 
-Backend engineer at Toast, working on how prospective restaurant customers become sales leads: a Kotlin gateway between Toast's web apps and its marketing/scheduling vendors, plus the retries, monitoring, and staged rollouts for resilience and observability.
+Senior software engineer at Toast, working on how prospective restaurant customers become sales leads: a Kotlin gateway between Toast's web apps and its marketing/scheduling vendors, plus the retries, monitoring, and staged rollouts for resilience and observability.
 
 Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline operations, and international public health data pipelines.  Primary languages are Kotlin, Python and Java; comfortable in TypeScript and SQL.
 
