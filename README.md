@@ -52,7 +52,7 @@ Boston (Somerville), MA. Earlier backend work spans healthcare IT, airline opera
 | gtfs-demo | 2,724 | 2,350 | 367 | 5,441 | 0 | 2,108 | 7,549 |
 | **TOTAL** | **29,646** | **39,848** | **6,391** | **75,885** | **43,981** | **15,110** | **134,976** |
 
-*Updated 2026-12-19*
+*Updated 2026-12-21*
 <!-- loc-report:end -->
 
 ## Links
